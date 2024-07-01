@@ -1,6 +1,6 @@
 ### Einleitung
 
-Sicher kennen Sie bereits ChatGPT, Microsoft Copilot (Bing) & Co. Hinter diesen Systemen, die oft als "Künstliche Intelligenz" vermarktet werden, stehen so genannte "große Sprachmodelle", bzw. heutzutage auch "Multi-Modale, große Sprachmodelle". In diesem Artikel möchte ich näher darauf eingehen, wie diese Technologie genau funktioniert. Das hilft uns, sie nicht nur besser zu verstehen, um auch besser mit ihr arbeiten zu können, sondern auch, sie zu "entzaubern" und irrationale Ängste, die uns bei dieser neuen, bahnbrechenden Technologie oft begegnen, abzubauen.
+Sicher kennen Sie bereits ChatGPT, Microsoft Copilot (Bing) & Co. Hinter diesen Systemen, die oft als "Künstliche Intelligenz" vermarktet werden, stehen so genannte "große Sprachmodelle", bzw. heutzutage auch "Multi-Modale, große Sprachmodelle". In diesem Artikel möchte ich näher darauf eingehen, wie diese Technologie genau funktioniert. Das hilft uns, sie nicht nur besser zu verstehen, um besser mit ihr arbeiten zu können, sondern auch, sie zu "entzaubern" und irrationale Ängste, die uns bei dieser neuen, bahnbrechenden Technologie oft begegnen, abzubauen.
 
 #### Was ist eigentlich ein (großes) Sprachmodell?
 
